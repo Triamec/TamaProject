@@ -2,7 +2,6 @@
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <RootNamespace>Triamec.Tam.Samples</RootNamespace>
     <Optimize>true</Optimize>
 
     <!-- Set this to false in order to exclude sources and other assets which allow for fast reverse engineering. -->
